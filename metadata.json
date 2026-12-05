@@ -1,0 +1,8 @@
+{
+  "name": "Tapasel SGC — Control de Calidad de Tableros Eléctricos",
+  "description": "Sistema integral de gestión de calidad, trazabilidad normativa, inspección en planta, metrología, no conformidades y liberación documental para Tableros para sistemas eléctricos S.A.S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
